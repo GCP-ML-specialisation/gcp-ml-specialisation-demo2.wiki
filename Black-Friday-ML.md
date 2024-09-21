@@ -1,4 +1,3 @@
-# Demo 2
 ## Business Goals
 
 The primary business goal is to predict the customer's purchase amount during the Black Friday sales event. By accurately predicting purchase amounts, the business can better understand customer behaviour, optimise inventory management, tailor marketing strategies, and improve overall sales performance. The machine learning use case here is a regression problem, where the task is to predict a continuous target variable (the purchase amount) based on a set of input features (customer demographics, product details, etc.). Specifically, an XGBoost regression model (XGBRegressor) is used to make these predictions.
